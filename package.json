@@ -1,0 +1,8 @@
+{
+  "name": "decision-tree-split-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Explore entropy, Gini impurity, and information gain for categorical decision-tree splits.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
